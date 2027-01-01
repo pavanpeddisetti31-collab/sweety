@@ -1,0 +1,51 @@
+{
+  "name": "sweety",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A personal blood glucose journal with private readings and clear reports.",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:server": "node --env-file-if-exists=.env --watch server/index.js",
+    "dev:client": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.js",
+    "db:seed": "node --env-file-if-exists=.env scripts/seed.js",
+    "setup": "node scripts/setup.js",
+    "test": "npm run test:api && npm run test:ui",
+    "test:api": "node --test --test-concurrency=1 tests/api.test.js",
+    "test:ui": "vitest run",
+    "check": "npm run test && npm run build"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@fontsource-variable/dm-sans": "6.0.2",
+    "@fontsource-variable/manrope": "6.0.0",
+    "bcryptjs": "3.0.3",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.6",
+    "express-session": "1.19.0",
+    "helmet": "9.0.0",
+    "lucide-react": "1.98.0",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "3.11.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@testing-library/jest-dom": "8.0.0",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.15",
+    "@vitejs/plugin-react": "6.4.0",
+    "embedded-postgres": "18.7.0-beta.19",
+    "jsdom": "31.3.0",
+    "supertest": "7.3.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
