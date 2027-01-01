@@ -3,21 +3,18 @@ Subject: Re: Next Steps – Please submit the assessment
 
 Dear Kenpath Engineering Team,
 
-Thank you for the opportunity. I have completed Sweety, the blood glucose tracker assignment for the Junior Full Stack Developer – JavaScript & AI role.
+Thank you for the opportunity. Please find my completed Sweety assignment for the Junior Full Stack Developer – JavaScript & AI role.
 
-GitHub repository: [insert the verified public repository URL after preview approval]
+GitHub repository: https://github.com/pavanpeddisetti31-collab/sweety
+Screenshots: https://github.com/pavanpeddisetti31-collab/sweety/tree/main/screenshots
 
-The application includes sign-up/login, private reading CRUD, the required validation rules, and daily, month-to-date and previous-month reports. I also included pagination, charts, CSV summaries, frontend form tests and Docker configuration.
+The application includes sign-up/login with bcrypt password hashing, private reading CRUD, all required date/slot/value validations, and daily, month-to-date and previous-month reports. I also included pagination, charts, CSV summaries, frontend form tests and Docker configuration.
 
-The README explains setup, standard PostgreSQL configuration, test commands and my assumptions. A fictional demo account and seed script are included. Screenshots are available in the repository's screenshots folder.
+Verification: 43 API/persistence checks, 6 React form tests and 3 browser workflows passed locally. The API was also verified against standard PostgreSQL 18. The README documents setup, database configuration, the fictional demo account, test commands and my assumptions. AI-assisted development and implementation notes are documented there as well.
 
-The project was developed with AI-assisted tools. I have documented the implementation decisions and limitations and am preparing to walk through the code and the tests.
+To try the local demo: npm ci, npm run setup, then npm run dev. The README also explains running with a standard PostgreSQL server.
 
-Thank you for reviewing my submission. I look forward to discussing my approach.
+I have attached overview, report and mobile screenshots. Thank you for reviewing my submission. I look forward to discussing my approach.
 
 Regards,
 Pavan Kumar
-
----
-
-Draft only. Before sending: verify the public repository URL in a signed-out browser, include the final verified test summary, attach selected screenshots if useful, and reply in the assignment's existing email thread. The user's requested preview comes first.

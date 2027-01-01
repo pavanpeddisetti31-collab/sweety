@@ -1,5 +1,7 @@
 # Sweety
 
+[Public GitHub repository](https://github.com/pavanpeddisetti31-collab/sweety)
+
 A private blood glucose journal built with **React, Node.js, Express and PostgreSQL** for the Kenpath Junior Full Stack Developer assignment.
 
 Four daily check-ins, clear validation, and daily / month-to-date / previous-month reports. The interface works on desktop and mobile, includes keyboard-accessible dialogs, and keeps each account's readings separate.
