@@ -9,8 +9,13 @@ const server = app.listen(Number(process.env.PORT || 3001), process.env.HOST || 
 });
 let closing = false;
 async function close() {
-  if (closing) return; closing = true;
-  server.close(async () => { await db.close(); process.exit(0); });
+  if (closing) return;
+  closing = true;
+  server.close(async () => {
+    await db.close();
+    process.exit(0);
+  });
   setTimeout(() => process.exit(1), 10000).unref();
 }
-process.on('SIGINT', close); process.on('SIGTERM', close);
+process.on('SIGINT', close);
+process.on('SIGTERM', close);

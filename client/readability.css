@@ -1,0 +1,287 @@
+/* Keep supporting copy legible on both the pale canvas and white panels. */
+.nav-item {
+  color: #5a6c52;
+}
+.avatar {
+  color: #6e5940;
+}
+.demo-tag {
+  color: #4b603d;
+}
+.input-with-unit > span {
+  color: #617153;
+}
+.breadcrumb {
+  font-size: 12px;
+  color: #697563;
+}
+.breadcrumb strong {
+  color: #4b5f46;
+}
+.today-label {
+  font-size: 11px;
+  color: #66755d;
+}
+.profile-text strong {
+  font-size: 11px;
+}
+.profile-text small {
+  font-size: 10px;
+  color: #617153;
+}
+.page-heading p {
+  color: #617153;
+  font-size: 13px;
+}
+.eyebrow,
+.page-heading .eyebrow {
+  color: #5d704f;
+}
+.nav-heading {
+  color: #5a6c4c;
+}
+.sidebar-note p,
+.sidebar-bottom,
+.sidebar-bottom small {
+  color: #5b6f4c;
+}
+.demo-banner {
+  color: #566441;
+  font-size: 11px;
+}
+.demo-banner small {
+  font-size: 10px;
+}
+.context-weekday {
+  color: #637454;
+  font-size: 11px;
+}
+.stat-label {
+  font-size: 12px;
+  color: #66755e;
+}
+.stat-card p {
+  font-size: 10px;
+  color: #617153;
+}
+.stat-value > span {
+  font-size: 11px;
+  color: #617153;
+}
+.panel-heading h2 {
+  font-size: 15px;
+}
+.panel-heading p {
+  font-size: 11px;
+  color: #617153;
+}
+.compact-select {
+  font-size: 10px;
+  color: #566b48;
+}
+.chart-legend,
+.chart-legend > small {
+  font-size: 10px;
+  color: #607151;
+}
+.chart-data {
+  font-size: 10px;
+  color: #687b57;
+}
+.daily-card .eyebrow {
+  font-size: 8px;
+  color: #53683c;
+}
+.daily-card > p,
+.completion-caption,
+.daily-card-bottom {
+  font-size: 11px;
+  color: #53683c;
+}
+.completion-count > span {
+  color: #566b40;
+}
+.day-slot h3 {
+  font-size: 13px;
+  color: #516443;
+}
+.day-slot > p {
+  font-size: 10px;
+  color: #617153;
+}
+.slot-state,
+.has-reading .slot-state {
+  font-size: 9px;
+  color: #5d724c;
+}
+.slot-reading > span,
+.slot-no-reading > span {
+  font-size: 10px;
+  color: #617153;
+}
+.slot-actions .text-button {
+  font-size: 10px;
+  color: #5c7148;
+}
+.slot-actions .icon-button {
+  color: #708562;
+}
+.slot-add {
+  font-size: 10px;
+  color: #596f43;
+}
+.readings-panel .text-button {
+  font-size: 11px;
+}
+.field,
+.slot-fieldset legend {
+  font-size: 12px;
+}
+.field-hint,
+.modal-description {
+  font-size: 11px;
+  color: #60714e;
+}
+.field input::placeholder {
+  color: #617153;
+}
+.slot-number {
+  color: #536a3e;
+}
+.auth-subtitle {
+  font-size: 12px;
+  color: #617153;
+}
+.auth-switch {
+  font-size: 11px;
+  color: #617153;
+}
+.auth-switch .text-button {
+  font-size: 11px;
+}
+.demo-divider {
+  color: #617153;
+  font-size: 8px;
+}
+.demo-button {
+  font-size: 12px;
+  color: #5d7748;
+}
+.demo-caption,
+.auth-footnote {
+  font-size: 10px;
+  color: #617153;
+}
+.story-kicker,
+.story-copy > p,
+.story-footer {
+  color: #c1d2b4;
+}
+.story-copy > p {
+  font-size: 13px;
+}
+.art-label,
+.art-number > span,
+.art-caption,
+.art-card-footer {
+  color: #546c41;
+}
+.empty {
+  color: #617153;
+}
+.app-footer,
+.app-footer > span:first-child {
+  font-size: 10px;
+  color: #617153;
+}
+.pill {
+  font-size: 10px;
+  color: #677e53;
+}
+th {
+  font-size: 10px;
+  color: #687c55;
+}
+td,
+.table-slot {
+  font-size: 12px;
+  color: #5f754e;
+}
+.table-secondary,
+.unit {
+  font-size: 10px;
+  color: #617153;
+}
+.pagination {
+  font-size: 11px;
+  color: #6b7e58;
+}
+.segmented button {
+  font-size: 11px;
+  color: #647b50;
+}
+.report-intro p {
+  font-size: 12px;
+  color: #6b7e58;
+}
+.report-intro small {
+  font-size: 10px;
+  color: #617153;
+}
+@media (max-width: 720px) {
+  .breadcrumb {
+    font-size: 10px;
+  }
+  .page-heading p {
+    font-size: 11px;
+  }
+  .demo-banner {
+    font-size: 9px;
+  }
+  .stat-label {
+    font-size: 10px;
+  }
+  .stat-card p {
+    font-size: 8px;
+  }
+  .stat-value > span {
+    font-size: 10px;
+  }
+  .panel-heading h2 {
+    font-size: 13px;
+  }
+  .panel-heading p {
+    font-size: 9px;
+  }
+  .compact-select {
+    font-size: 9px;
+  }
+  .day-slot h3 {
+    font-size: 11px;
+  }
+  .day-slot > p {
+    font-size: 9px;
+  }
+  .slot-state {
+    font-size: 8px;
+  }
+  .readings-panel .text-button {
+    font-size: 10px;
+  }
+  .slot-actions .text-button {
+    font-size: 9px;
+  }
+  .slot-add {
+    font-size: 10px;
+  }
+  .app-footer,
+  .app-footer > span:first-child {
+    font-size: 8px;
+  }
+  .modal-description {
+    font-size: 11px;
+  }
+  .auth-form-wrap > .eyebrow {
+    font-size: 8px;
+  }
+}

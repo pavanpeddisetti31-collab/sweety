@@ -19,7 +19,11 @@
     "test": "npm run test:api && npm run test:ui",
     "test:api": "node --test --test-concurrency=1 tests/api.test.js",
     "test:ui": "vitest run",
-    "check": "npm run test && npm run build"
+    "test:browser": "playwright test",
+    "test:postgres": "node scripts/check-postgres.js",
+    "check": "npm run test && npm run build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@electric-sql/pglite": "0.6.4",
@@ -37,6 +41,7 @@
     "recharts": "3.11.3"
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.66.1",
     "@testing-library/jest-dom": "8.0.0",
     "@testing-library/react": "16.3.3",
@@ -44,6 +49,7 @@
     "@vitejs/plugin-react": "6.4.0",
     "embedded-postgres": "18.7.0-beta.19",
     "jsdom": "31.3.0",
+    "prettier": "3.10.3",
     "supertest": "7.3.2",
     "vite": "8.4.6",
     "vitest": "5.1.2"
