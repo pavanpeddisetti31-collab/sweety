@@ -1,0 +1,33 @@
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: sweety
+      POSTGRES_PASSWORD: sweety_local
+      POSTGRES_DB: sweety
+    volumes:
+      - sweety-postgres:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U sweety -d sweety']
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  app:
+    build: .
+    ports:
+      - '127.0.0.1:3001:3001'
+    environment:
+      NODE_ENV: development
+      HOST: 0.0.0.0
+      PORT: 3001
+      APP_ORIGIN: http://127.0.0.1:3001
+      APP_TIME_ZONE: Asia/Kolkata
+      SESSION_SECRET: ${SESSION_SECRET:?Set SESSION_SECRET in .env first}
+      DB_DRIVER: postgres
+      DATABASE_URL: postgresql://sweety:sweety_local@db:5432/sweety
+      PG_SSL: 'false'
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  sweety-postgres:
