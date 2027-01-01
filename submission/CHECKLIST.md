@@ -14,6 +14,6 @@
 - [x] User reviews the working preview.
 - [x] Publish the approved repository publicly and verify unauthenticated access.
 - [x] Fill in the real repository URL in the email draft.
-- [ ] Reply in the original Kenpath assignment thread before 3 January 2027.
+- [x] Reply in the original Kenpath assignment thread before 3 January 2027. Submitted 1 January 2027 with overview, report and mobile screenshots.
 
 The original brief asks for screenshots **or** a short recording; screenshots are included. A recording is optional. Do not claim live deployment, Docker execution or hosted CI verification unless those have actually been exercised.

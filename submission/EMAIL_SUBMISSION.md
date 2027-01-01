@@ -1,3 +1,5 @@
+Status: Sent in the original assignment thread on 1 January 2027.
+
 To: careers@kenpath.io (reply in the original assignment thread)
 Subject: Re: Next Steps – Please submit the assessment
 

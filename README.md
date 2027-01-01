@@ -126,7 +126,7 @@ scripts/          Setup, schema application, demo seed and PostgreSQL verificati
 tests/            API integration, React form and browser workflow tests
 screenshots/      Actual desktop, mobile, sign-in, form, journal and report screenshots
 docs/             API, architecture, verification and interview preparation
-submission/       Draft submission email and reviewer checklist
+submission/       Submission email and reviewer checklist
 .github/workflows/ Automated checks for a future GitHub repository
 ```
 
