@@ -30,6 +30,12 @@ Browser workflows cover the seeded demo, report selection, CSV download, journal
 
 ## Limits
 
-These are local results, not a claim of a formal accessibility/security audit. The axe scan samples three screens; manual screen-reader and broad cross-browser testing remain future work. Chrome was used for browser workflows. No load test, hosted deployment, real patient dataset, clinical validation, Docker execution, database backup/restore drill or remote GitHub Actions run was performed. Docker and CI configurations are supplied for reproduction but are not described as verified deployments.
+These are local results, not a claim of a formal accessibility/security audit. The axe scan samples three screens; manual screen-reader and broad cross-browser testing remain future work. Chrome was used for browser workflows. No load test, hosted deployment, real patient dataset, clinical validation, Docker execution or database backup/restore drill was performed. Docker configuration is supplied for reproduction and is not described as a verified deployment.
 
-The local preview uses fictional data in PGlite; standard PostgreSQL is exercised by integration tests and required for production. Database files and credentials are excluded from Git. The submission email is a draft and the repository has not been published while the user reviews the preview.
+The local preview uses fictional data in PGlite; standard PostgreSQL is exercised by integration tests and required for production. Database files and credentials are excluded from Git. The public repository and its screenshot links were verified without authentication after the user approved the preview. The submission email status is tracked separately in submission/CHECKLIST.md.
+
+## Public GitHub verification
+
+Repository: https://github.com/pavanpeddisetti31-collab/sweety
+
+[GitHub Actions run 1](https://github.com/pavanpeddisetti31-collab/sweety/actions/runs/53129722318) completed successfully on implementation commit 2b5c8de7ae51d093a1332a3df2ea32c893d5ebe7. The Linux job passed dependency installation, the API/form/build checks, the standard PostgreSQL service checks, demo setup, and all browser workflows. Screenshot and trace artifacts were uploaded successfully. Documentation-only receipt updates do not change the verified implementation.

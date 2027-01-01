@@ -12,7 +12,7 @@
 - [x] Notes on assumptions and future improvements.
 - [x] Separate local Git repository with implementation phase commits.
 - [x] User reviews the working preview.
-- [ ] Publish the approved repository publicly and verify unauthenticated access.
+- [x] Publish the approved repository publicly and verify unauthenticated access.
 - [x] Fill in the real repository URL in the email draft.
 - [ ] Reply in the original Kenpath assignment thread before 3 January 2027.
 

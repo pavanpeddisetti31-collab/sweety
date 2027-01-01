@@ -113,7 +113,7 @@ On local Windows, browser tests use installed **Google Chrome**. In a CI environ
 
 For an existing dedicated empty PostgreSQL **test** database, set `TEST_DATABASE_URL` and run `npm run test:api`. Never point this at a real application database: the suite deletes reading fixtures.
 
-The CI workflow runs the build, API/form tests, API tests with a PostgreSQL service and browser workflows. It is included for reproducibility; a local test run is not a claim that GitHub CI has run.
+The CI workflow runs the build, API/form tests, API tests with a PostgreSQL service and browser workflows. [The first public GitHub Actions run passed](https://github.com/pavanpeddisetti31-collab/sweety/actions/runs/53129722318) on implementation commit 2b5c8de7ae51d093a1332a3df2ea32c893d5ebe7. Subsequent documentation-only status updates use skip-ci commits.
 
 See [verification details](docs/TESTING.md) for the recorded checks and limitations.
 
